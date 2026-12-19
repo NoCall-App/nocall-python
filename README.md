@@ -6,7 +6,7 @@ Official Python client for the [NoCall API](https://nocall.io): phone number loo
 
 ## Install
 
-Python 3.9 or newer. No dependencies.
+Python 3.10 or newer. No dependencies.
 
 ```bash
 pip install git+https://github.com/NoCall-App/nocall-python

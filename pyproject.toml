@@ -7,7 +7,7 @@ name = "nocall"
 version = "0.1.0"
 description = "Python client for the NoCall API: phone number lookup, spam call and SMS scam checks."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["phone", "phone-lookup", "spam", "sms", "scam", "caller-id"]
 
 [project.urls]
