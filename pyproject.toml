@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nocall"
+version = "0.1.0"
+description = "Python client for the NoCall API: phone number lookup, spam call and SMS scam checks."
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["phone", "phone-lookup", "spam", "sms", "scam", "caller-id"]
+
+[project.urls]
+Homepage = "https://nocall.io"
+Repository = "https://github.com/NoCall-App/nocall-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nocall"]
